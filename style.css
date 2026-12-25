@@ -1,0 +1,31 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: "Space Grotesk", "Trebuchet MS", Arial, sans-serif;
+  margin: 40px;
+}
+
+a {
+  color: lime;
+  margin-right: 10px;
+}
+
+button {
+  background-color: green;
+  color: white;
+  padding: 8px;
+}
+
+img {
+  max-width: 250px;
+  height: auto;
+}
+
+table, th, td {
+  border: 1px solid lime;
+  padding: 8px;
+}
+
+footer {
+  color: gray;
+}
